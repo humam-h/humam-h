@@ -1,4 +1,4 @@
-
+![Humam Alhalabi — AI & Software Solutions Engineer](profile-banner.png)
 # Humam Alhalabi
 
 **AI & Software Solutions Engineer**
